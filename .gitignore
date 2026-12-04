@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# temp files from the jq recipes (they write "$F.tmp" before replacing the file)
+*.tmp
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
