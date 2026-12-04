@@ -64,12 +64,20 @@ Open a starter file and copy templates out (Ctrl+C / Ctrl+V), or load `c4-starte
 into Excalidraw's library panel and drag templates in. Then edit each label:
 `Name / [Type: Technology] / Description`.
 
+## When to use this, and when to use Structurizr
+
+Use **C4 Starter for Excalidraw** for sketching: early design, workshops, explaining an idea,
+mixing C4 with free drawing, with an agent doing the copying and connecting.
+
+Use **[Structurizr](https://structurizr.com/)** when the architecture becomes documentation
+you maintain: one model, many consistent views, validation, reviewable diffs.
+
 ## Limits
 
 - Agents place shapes by coordinates and can't see the canvas: expect to tidy the layout yourself.
 - The connect recipe draws left-to-right arrows; other directions need adjusting.
-- Each file is one diagram, not a shared model. If you need several diagrams kept consistent
-  from one model, look at [Structurizr](https://structurizr.com/).
+- Each file is one diagram, not a shared model: renaming an element in one diagram doesn't
+  update the others.
 - The recipes were tested with jq 1.8.1.
 
 ## Regenerate
@@ -92,4 +100,4 @@ See [c4-starter-generator/README.md](c4-starter-generator/README.md).
 
 ## License
 
-To be chosen.
+[MIT](LICENSE). The C4 model itself is by Simon Brown, licensed CC BY 4.0 (see Credits).
